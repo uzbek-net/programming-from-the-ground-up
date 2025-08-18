@@ -1,5 +1,7 @@
 # Git Commit Example
-```feat: add hat wobble
+
+```
+feat: add hat wobble
 ^--^  ^------------^
 |     |
 |     +-> Summary in present tense.
