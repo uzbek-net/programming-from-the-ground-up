@@ -23,8 +23,17 @@ feat: add hat wobble
 
 ## NixOS
 ```bash
-direnv allow
+# Open in bash by default
 nix develop
+
+# If you want other shell
+nix develop -c $SHELL
+
+# if you have direnv (optional)
+direnv allow
+
+# VSCode
+code .
 ```
 
 Website runs on `localhost:3000/`
@@ -32,3 +41,5 @@ Website runs on `localhost:3000/`
 mdbook serve --open
 ```
 
+The development environment has whatever you may need already, but feel free to add or remove whatever
+inside `shell.nix`.

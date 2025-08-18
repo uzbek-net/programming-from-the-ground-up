@@ -1,5 +1,5 @@
 {
-  description = "Standards written by Uzbek L10N";
+  description = "Rust book template written by Uzbek L10N (@uzbek-net)";
 
   # inputs are other flakes you use within your own flake, dependencies
   # for your flake, etc.
